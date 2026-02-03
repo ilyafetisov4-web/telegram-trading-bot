@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+pandas
+numpy
+yfinance
+ta
+flask
+requests
+websocket-client
